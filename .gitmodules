@@ -1,0 +1,3 @@
+[submodule "grub-0.97"]
+	path = grub-0.97
+	url = https://github.com/sagsango/grub-0.97.git
